@@ -18,8 +18,8 @@ cd acai_control
 ```
 
 ## Estrutura
-
-projeto_lu
+```
+acai_control
     .pytest_cache
         cache
             lastfailed
@@ -64,7 +64,7 @@ projeto_lu
     .gitignore
     README.md
     requirements.txt
-
+```
 ## Objetivo
 
 Montar um sistema que atenda as necessidades de gerenciamento de estoque, gestão financeira do comércio e controle de vendas e pedidos.
